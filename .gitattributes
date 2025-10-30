@@ -1,0 +1,10 @@
+﻿# Normalize all text files
+* text=auto
+
+# Ensure python files keep LF in repo (optional but common)
+*.py text eol=lf
+
+# Binary files should not be converted
+*.png binary
+*.jpg binary
+*.exe binary
