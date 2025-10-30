@@ -1,0 +1,77 @@
+# ==============================
+# 💬 Cyberbullying Detection System on Social Media (WhatsApp Clone)
+# Git Ignore File (Final Version)
+# ==============================
+
+# -----------------------------
+# 🧠 Python & Environment
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.tmp
+
+# Virtual environments
+cybervenv/
+.venv/
+venv/
+env/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------------------
+# 🖥️ System Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------
+# 🧾 Data & Model Files
+# -----------------------------
+*.csv
+*.xlsx
+*.json
+
+# Keep the dataset if needed (uncomment next line to keep)
+#!cyberbullying_dataset.csv
+
+# -----------------------------
+# 📸 Media Files
+# -----------------------------
+/Screenshots/*.png
+/Screenshots/*.jpg
+
+# Keep screenshots folder but not the images (optional)
+/Screenshots/
+
+# -----------------------------
+# ⚙️ Logs & Cache
+# -----------------------------
+*.log
+*.bak
+*.swp
+cyber_logs.txt
+
+# -----------------------------
+# 🧰 IDE & Build Files
+# -----------------------------
+.vscode/
+.idea/
+*.code-workspace
+__pycache__/
+build/
+dist/
+*.spec
+
+# -----------------------------
+# 🚀 Miscellaneous
+# -----------------------------
+*.zip
+*.rar
+*.7z
