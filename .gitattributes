@@ -1,7 +1,7 @@
 ﻿# Normalize all text files
 * text=auto
 
-# Ensure python files keep LF in repo (optional but common)
+# Ensure python files keep LF in repo
 *.py text eol=lf
 
 # Binary files should not be converted

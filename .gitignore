@@ -1,0 +1,68 @@
+﻿# =========================================
+# 📦 Python + PyQt5 + Data Science Project
+# Cyberbullying Detection System on Social Media
+# =========================================
+
+# ---- Virtual Environment ----
+cybervenv/
+venv/
+.env/
+env/
+*.pyc
+
+# ---- System & IDE Files ----
+.DS_Store
+Thumbs.db
+__pycache__/
+*.log
+*.tmp
+*.bak
+
+# ---- Python Cache / Bytecode ----
+*.py[cod]
+*.class
+__pycache__/
+*.pyo
+
+# ---- Jupyter / IPython ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---- Model & Vectorizer Files ----
+*.pkl
+*.joblib
+
+# ---- Dataset Files ----
+*.csv
+*.xlsx
+*.xls
+
+# ---- Build & Distribution ----
+build/
+dist/
+*.egg-info/
+*.spec
+
+# ---- Local Config / Credentials ----
+*.env
+config.json
+settings.json
+
+# ---- Logs ----
+cyber_logs.txt
+logs/
+*.log
+
+# ---- VSCode / PyCharm ----
+.vscode/
+.idea/
+
+# ---- Screenshots & Outputs ----
+Screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# ---- Git backup or metadata folders ----
+.git_backup_whatsapp/
+.git_backup*/
