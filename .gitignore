@@ -66,3 +66,8 @@ Screenshots/
 # ---- Git backup or metadata folders ----
 .git_backup_whatsapp/
 .git_backup*/
+
+# Allow Screenshots folder to be visible
+!/"Whatsapp clone"/Screenshots/
+!/"Whatsapp clone"/Screenshots/*
+
