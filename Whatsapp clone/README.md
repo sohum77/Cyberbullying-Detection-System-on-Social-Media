@@ -1,7 +1,6 @@
 # 💬 Cyberbullying Detection System on Social Media (WhatsApp Clone)
 
-This project is a **Python-based WhatsApp Clone** integrated with a **Machine Learning model** that detects cyberbullying messages in real time.  
-It demonstrates how **AI can be used to make online communication safer** by identifying and blocking harmful or offensive messages before they are sent.
+This project is a **Python-based WhatsApp Clone** integrated with a **Machine Learning model** that detects cyberbullying messages in real time. It demonstrates how **AI can be used to make online communication safer** by identifying and blocking harmful or offensive messages before they are sent.
 
 ---
 
@@ -91,7 +90,6 @@ This project’s concept and functionality can be extended into several real-wor
 
 ## 📁 Project Folder Structure
 
-```markdown
 D:\Data Science Projects\Cyberbullying Detection System on Social Media\
 │
 ├── cybervenv\                               # Virtual environment (ignored by Git)
@@ -100,7 +98,7 @@ D:\Data Science Projects\Cyberbullying Detection System on Social Media\
 │   ├── Scripts\
 │   └── pyvenv.cfg
 │
-└── WhatsApp clone\
+└── WhatsApp clone\                          # Main project folder
     │
     ├── /assets/                             # UI icons and design assets
     │   ├── attach_icon.png
@@ -144,20 +142,22 @@ D:\Data Science Projects\Cyberbullying Detection System on Social Media\
     │   ├── 09_dataset_snapshot.png
     │   └── 10_combined_view.png
     │
-    ├── .gitignore                           # Ignored files and folders
     ├── cyber_logs.txt                       # Log file generated during runtime
-    ├── cyber_model.pkl                      # Trained ML model
-    ├── cyberbullying_dataset.csv            # Training dataset
+    ├── cyber_model.pkl                      # Trained ML model (ignored in GitHub)
+    ├── cyberbullying_dataset.csv            # Training dataset (ignored in GitHub)
     ├── debug_model_check.py                 # Debugging model predictions
     ├── model.py                             # Model utility functions
-    ├── README.md                            # Documentation file
+    ├── README.md                            # Project documentation
     ├── Requirements.txt                     # Dependencies list
     ├── test_model.py                        # Model testing script
     ├── train_cyber_model.py                 # ML model training script
-    ├── vectorizer.pkl                       # Text vectorizer
+    ├── vectorizer.pkl                       # Text vectorizer (ignored in GitHub)
     ├── view_dataset_pretty.py               # Script for clean dataset preview
     └── whatsapp_clone.py                    # Main PyQt5 application
-```
+
+│
+├── .gitattributes                           # Git settings for line endings and binaries
+├── .gitignore                               # Git ignore rules for virtual env, models, logs, etc.
 
 ---
 
