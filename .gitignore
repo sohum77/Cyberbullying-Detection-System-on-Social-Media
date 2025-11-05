@@ -1,32 +1,22 @@
 ﻿# =========================================
-# 📦 Python + PyQt5 + Data Science Project
+# Python + PyQt5 + Data Science Project
 # Cyberbullying Detection System on Social Media
 # =========================================
 
 # ---- Virtual Environment ----
 cybervenv/
 venv/
-.env/
+.env
 env/
-*.pyc
 
-# ---- System & IDE Files ----
-.DS_Store
-Thumbs.db
+# ---- Python cache / Bytecode ----
 __pycache__/
-*.log
-*.tmp
-*.bak
-
-# ---- Python Cache / Bytecode ----
 *.py[cod]
-*.class
-__pycache__/
 *.pyo
+*.pyc
 
 # ---- Jupyter / IPython ----
 .ipynb_checkpoints/
-*.ipynb_checkpoints
 
 # ---- Model & Vectorizer Files ----
 *.pkl
@@ -53,21 +43,13 @@ cyber_logs.txt
 logs/
 *.log
 
-# ---- VSCode / PyCharm ----
+# ---- IDE / Editor ----
 .vscode/
 .idea/
 
-# ---- Screenshots & Outputs ----
-Screenshots/
-*.png
-*.jpg
-*.jpeg
+# ---- OS files ----
+.DS_Store
+Thumbs.db
 
-# ---- Git backup or metadata folders ----
-.git_backup_whatsapp/
-.git_backup*/
-
-# Allow Screenshots folder to be visible
-!/"Whatsapp clone"/Screenshots/
-!/"Whatsapp clone"/Screenshots/*
-
+# ---- Keep screenshots visible ----
+# (We do NOT ignore image formats globally so your screenshots appear on GitHub)
