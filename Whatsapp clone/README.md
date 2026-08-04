@@ -32,7 +32,7 @@ This project’s concept and functionality can be extended into several real-wor
    Integrate real-time message filtering systems that flag or hide cyberbullying comments before they are posted.
 
 2. **💬 Messaging Apps (WhatsApp, Telegram, Discord):**  
-   Detect and warn users if a message contains hate speech, harassment, or offensive language — preventing it from being sent.
+   Detect and warn users if a message contains hate speech, harassment, or offensive language preventing it from being sent.
 
 3. **🏫 Educational Platforms & E-Learning Communities:**  
    Monitor student chats or discussion boards to maintain a safe and respectful online learning space.
@@ -190,7 +190,7 @@ I do **not have access to the original training code, dataset, or model configur
 These files have been used **solely for demonstration and integration purposes** within this project.  
 
 If there are any issues or copyright concerns regarding these model files,  
-please contact me — I will remove or replace them immediately.
+please contact me, I will remove or replace them immediately.
 
 ---
 
@@ -200,7 +200,7 @@ All **data, images, sounds, and icons** used in this project were collected from
 However, I **do not know or remember the exact sources** from which they were obtained.  
 
 They have been included **only for educational and demonstration purposes**, not for any commercial or profit-making use.  
-If any of these materials violate copyright or licensing, please contact me — I will immediately remove or replace them.
+If any of these materials violate copyright or licensing, please contact me, I will immediately remove or replace them.
 
 ---
 
@@ -235,6 +235,6 @@ If any of these materials violate copyright or licensing, please contact me — 
 
 ## ❤️ Thank You
 
-This project was built with **curiosity, patience, and passion** — blending data science and UI design into one practical AI-based safety system.  
+This project was built with **curiosity, patience, and passion** blending data science and UI design into one practical AI-based safety system.  
 Your feedback and suggestions are always welcome! 🌱
 
